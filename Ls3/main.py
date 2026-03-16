@@ -17,7 +17,7 @@
 
 # print("Oops wait, this is the correct one " + str(Grocery_list))
 
-## Exam. If score is >70, REMEDIAL!!!!!!!!!!!!##
+# # Exam. If score is >70, REMEDIAL!!!!!!!!!!!!##
 
 # Score = [75, 50, 80, 45, 65, 90, 100]
 
@@ -30,7 +30,7 @@
 # print("These are the ones who got remedial" + str(Remedial))
 # print("And these are the ones who passed" + str(Passed))
 
-##Dictionary##
+# #Dictionary##
 
 # song = {
 #     "Title"          : "All Of It",
@@ -52,7 +52,7 @@
 # print("Year Realeased : " + song["Year Released"])
 # print("Genre          : " + song["Genre"])
 
-## My school project ##
+# # My school project ##
 
 # def thanks():
 #   print("Thank you for your purchase!")
@@ -121,7 +121,7 @@
 #     Story()
 # Story()
 
-## Random Module ##
+# # Random Module ##
 
 # import random
 
@@ -138,21 +138,21 @@
 
 StudyGroup = ["Jamie", "Emily", "Sofia", "Ethan", "Reynold", "Harry", "Niki"]
 
-# for i in range (4):
-#     print(StudyGroup[i])
+for i in range (4):
+    print(StudyGroup[i])
 
-# i = 0
-# while i < 4:
-#     print(StudyGroup[i])
-#     i += 1
+i = 0
+while i < 4:
+    print(StudyGroup[i])
+    i += 1
 
-## MORE ABOUT LOOPS!! ##
+# MORE ABOUT LOOPS!! ##
 
-# for x in range (5):
-#     print("Hello World")
+for x in range (5):
+    print("Hello World")
 
-# N = "Neilvin Andrison"
+N = "Neilvin Andrison"
 
-# for x in range (100):
-#     print("Hello " + N + "!")
+for x in range (100):
+    print("Hello " + N + "!")
 

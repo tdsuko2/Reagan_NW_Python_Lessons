@@ -87,20 +87,26 @@ import random
 #     print("It is currently a WEEKEND!")
 # else:
 #     print("Please enter a valid string...")
-import math
-while True:
-    print("BODY MASS INDEX (BMI) ！")
-    weight=float(input("ENTER your MASS in KILOGRAMS HERE >>  "))
-    height=float(input("ENTER your HEIGHT in CENTIMETERS HERE >>"))
-    heightinmeters=height*100
-    BMI = math.ceil(weight/(heightinmeters*heightinmeters))
-    print("YOUR BMI is "+str(BMI))
-    if BMI<18.5:
-        print("You are UNDERWEIGHT, try and get a NORMAL BMI!")
-    elif 18.5<BMI<24.9:
-        print("You are NORMAL, keep up the CONSISTENCY!")
-    elif 25<BMI<29.9:
-        print("You are OVERWEIGHT, try and lose some weight!")
-    else:
-        print("You are OBESE, try and LOSE some weight!")
-    break
+# import math
+# while True:
+#     print("BODY MASS INDEX (BMI) ！")
+#     weight=float(input("ENTER your MASS in KILOGRAMS HERE     --->  "))
+#     height=float(input("ENTER your HEIGHT in CENTIMETERS HERE --->  "))
+#     heightinmeters=height/100
+#     BMI = math.ceil(weight/pow(heightinmeters, 2))
+#     print("YOUR BMI is "+str(BMI))
+#     if BMI<18.5:
+#         print("You are UNDERWEIGHT, try and get a NORMAL BMI!")
+#     elif 18.5<BMI<24.9:
+#         print("You are NORMAL, keep up the CONSISTENCY!")
+#     elif 25<BMI<29.9:
+#         print("You are OVERWEIGHT, try and lose some weight!")
+#     else:
+#         print("You are OBESE, try and LOSE some weight!")
+#     calculateagain=input("Do you want to CALCULATE your BMI again? (Y/N)  ")
+#     if calculateagain == "n" or calculateagain == "N":
+#         break
+#     if calculateagain == "y" or calculateagain == "Y":
+#         continue
+#     else:
+#         print("Please enter a valid string...")
